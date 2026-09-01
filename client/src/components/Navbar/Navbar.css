@@ -1,0 +1,39 @@
+.container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 60px;
+}
+
+.nav-links nav ul {
+    display: flex;
+    list-style: none;
+    gap: 40px;
+}
+
+.nav-links nav ul li a {
+    text-decoration: none;
+    color: var(--text);
+    transition: 0.3s;
+}
+
+.logo a h1 {
+    color: var(--primary);
+}
+
+.nav-links nav ul li a:hover {
+    text-decoration: underline;
+    text-decoration-thickness: 2px;
+    text-underline-offset: 5px;
+    color: var(--primary);
+}
+
+@media (max-width: 768px) {
+    .container {
+        padding: 15px 20px;
+    }
+
+    .nav-links nav ul {
+        display: none;
+    }
+}

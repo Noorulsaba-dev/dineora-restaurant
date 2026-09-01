@@ -1,0 +1,23 @@
+.menu-container {
+    border-radius: 30px;
+    background-color: #1E1E1E;
+    padding: 7px;
+}
+
+.menu-img img{
+    width: 100%;
+    margin: 0;
+    border-radius: 20px;
+}
+
+.menu-card-text h1 {
+    font-size: 1.5rem;
+    color: var(--primary);
+    text-align: center;
+}
+
+.menu-card-text p {
+    font-size: 1.2rem;
+    padding: 5px;
+    margin: 5px;
+}
