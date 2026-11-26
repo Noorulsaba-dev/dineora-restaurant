@@ -1,16 +1,78 @@
-# React + Vite
+# 🍽️ Dineora – Restaurant Website
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## 📌 Project Overview
 
-Currently, two official plugins are available:
+Dineora is a modern and responsive restaurant website built using React.js. It offers an elegant interface where visitors can explore restaurant offerings, discover the menu, and learn more about the restaurant.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🌐 Live Demo
 
-## React Compiler
+[View Live Demo](https://dineora-restaurant-black.vercel.app/)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## ✨ Features
 
-## Expanding the ESLint configuration
+- Modern and clean UI
+- Responsive design
+- Interactive navigation
+- Restaurant menu section
+- Attractive landing page
+- Reusable React components
+- User-friendly experience
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🛠️ Technologies Used
+
+- React.js
+- JavaScript
+- HTML5
+- CSS3
+- React Icons
+
+## 📁 Project Structure
+
+```text
+Dineora-Restaurant/
+│
+├── public/
+├── src/
+│   ├── assets/
+│   ├── components/
+│   ├── pages/
+│   ├── App.jsx
+│   └── main.jsx
+│
+├── package.json
+├── package-lock.json
+├── index.html
+└── README.md
+```
+
+## ⚙️ Installation & Setup
+
+**1. Clone the repository**
+
+```bash
+git clone YOUR_GITHUB_REPOSITORY_URL
+```
+
+**2. Navigate to the project folder**
+
+```bash
+cd Dineora-Restaurant
+```
+
+**3. Install dependencies**
+
+```bash
+npm install
+```
+
+**4. Start the development server**
+
+```bash
+npm run dev
+```
+
+**5. Open the local URL** displayed in your terminal.
+
+---
+
+**Dineora – Bringing Restaurant Experiences to the Web.**
